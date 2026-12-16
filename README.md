@@ -33,6 +33,8 @@
 ## Input:
 
 ### Output:
+<img width="515" height="457" alt="image" src="https://github.com/user-attachments/assets/174cd3df-ca3c-4cc7-a079-98e9e47e7698" />
+
 
 
 ### Name:
